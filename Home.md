@@ -1,0 +1,4 @@
+The Logistic Random Catastrophe (LRC) model is a stochastic differential equation model of logistic growth coupled to random catastrophes of constant fraction that arrive as a Poisson process.  This repository is a collection of MATLAB routines used for the stochastic simulation of the LRC model.  Results obtained using these routines appear in a paper arXiv:1707.04668 [q-bio.PE].  
+
+Code is organized as follows.  The "models" directory contains the core functions, with the most basic being lrcPaths.m, which takes model parameters as inputs and outputs sample paths.  To aid the organization of computations, a simulation class, "lrcClass", can be used that acts as a wrapper around the core functions and stores parameters and outputs.  There is also a basic class for the parameter list itself that has only initialization methods.  Examples will be uploaded at some point.  The organization and content of these routines is still evolving.  --BHS 12/15/17.
+
